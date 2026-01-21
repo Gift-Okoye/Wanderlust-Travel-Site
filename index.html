@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Premium Travel Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Wanderlust<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#packages">Packages</a>
+                <a href="#contact" class="btn btn-sm btn-primary">Book Now</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="overlay"></div>
+        <!-- Reliable High-Res Hero Image -->
+        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=1920&q=80"
+            alt="Beautiful Beach Sunset" class="hero-bg">
+        <div class="hero-content">
+            <span class="glass-badge">Explore the World</span>
+            <h1>Journey to <br><em>Extraordinary Places</em></h1>
+            <p>Unforgettable journeys to the world's most breathtaking places.</p>
+        </div>
+
+        <!-- Search Widget -->
+        <div class="search-container-wrapper">
+            <div class="search-widget container">
+                <form class="search-form">
+                    <div class="input-box">
+                        <label>Destination</label>
+                        <input type="text" placeholder="Where to?">
+                    </div>
+                    <div class="input-box">
+                        <label>Check-in</label>
+                        <input type="date">
+                    </div>
+                    <div class="input-box">
+                        <label>Guests</label>
+                        <select>
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3+ Guests</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary search-btn">Search</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Popular Destinations -->
+    <section id="destinations" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Curated spots for your next adventure</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80"
+                            alt="Paris">
+                        <span class="rating">★ 4.9</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Paris, France</h3>
+                        <p>The city of love, art, and exquisite cuisine. </p>
+                        <a href="#" class="link-arrow">Explore Paris &rarr;</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80"
+                            alt="Kyoto">
+                        <span class="rating">★ 4.8</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Kyoto, Japan</h3>
+                        <p>Ancient temples, traditional tea houses, and cherry blossoms.</p>
+                        <a href="#" class="link-arrow">Explore Kyoto &rarr;</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80"
+                            alt="Santorini">
+                        <span class="rating">★ 5.0</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Santorini, Greece</h3>
+                        <p>Whitewashed buildings clinging to cliffs above an azure sea.</p>
+                        <a href="#" class="link-arrow">Explore Santorini &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery (Storyteller Style) -->
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visual Journey</h2>
+                <p class="section-subtitle">Moments captured from around the globe</p>
+            </div>
+            <div class="story-grid">
+                <div class="story-item large">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80"
+                        alt="Mountain Lake">
+                    <div class="story-caption">Alpine Serenity</div>
+                </div>
+                <div class="story-item tall">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80"
+                        alt="Desert Road">
+                    <div class="story-caption">The Open Road</div>
+                </div>
+                <div class="story-item medium">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
+                        alt="Snowy Peaks">
+                    <div class="story-caption">Winter Peaks</div>
+                </div>
+                <div class="story-item medium">
+                    <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=800&q=80"
+                        alt="City pool">
+                    <div class="story-caption">Urban Oasis</div>
+                </div>
+                <div class="story-item wide">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                        alt="Beach">
+                    <div class="story-caption">Tropical Paradise</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+        <div class="container">
+            <div class="split-layout reverse-mobile">
+                <div class="split-content">
+                    <h2 class="section-title left-align">Why We Are Different</h2>
+                    <p class="split-desc">We don't just book trips; we craft experiences that stay with you for a
+                        lifetime. Here is why over 50,000 travelers trust us.</p>
+
+                    <ul class="features-list">
+                        <li>
+                            <div class="feature-icon">💰</div>
+                            <div class="feature-text">
+                                <strong>Best Price Guarantee</strong>
+                                <p>We match any competitor's price for the same package.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon">🌍</div>
+                            <div class="feature-text">
+                                <strong>Local Experts</strong>
+                                <p>Our guides are locals who know the hidden gems.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon">🛡️</div>
+                            <div class="feature-text">
+                                <strong>24/7 Global Support</strong>
+                                <p>We are always a phone call away, no matter where you are.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Reverting to simple image layout without the floating badge since that was part of the unwanted change -->
+                <div class="split-image">
+                    <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1000&q=80"
+                        alt="Happy Traveler">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Traveler Stories</h2>
+            <div class="grid-3">
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="quote">Every detail was taken care of. I didn't have to worry about a thing. The hotels
+                        were immaculate and the guides were friendly.</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
+                            alt="User 1">
+                        <div>
+                            <span class="name">John Doe</span>
+                            <span class="location">New York, USA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="quote">Wanderlust planned our honeymoon and it was magical. The sunset cruise they
+                        recommended was the highlight of our trip.</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+                            alt="User 2">
+                        <div>
+                            <span class="name">Sarah Jenkins</span>
+                            <span class="location">London, UK</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="quote">I've traveled with many agencies, but this was a tier above. The 'Local Expert'
+                        feature really made a difference in Tokyo.</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+                            alt="User 3">
+                        <div>
+                            <span class="name">Michael Chen</span>
+                            <span class="location">Singapore</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Partners (Logos) - Moved Here -->
+    <section class="partners-section">
+        <div class="container partners-grid">
+            <span class="partner-text">Trusted by:</span>
+            <div class="partner-logo">SKYWARD</div>
+            <div class="partner-logo">OCEANIC</div>
+            <div class="partner-logo">VISTAJET</div>
+            <div class="partner-logo">ATLAS</div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container newsletter-content">
+            <h2>Join our Travel Club</h2>
+            <p>Get exclusive deals, travel tips, and inspiration delivered to your inbox.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Wanderlust.</h3>
+                    <p>Crafting unforgettable travel experiences since 2010. Let us show you the world.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Press</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="#">Contact Us</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
